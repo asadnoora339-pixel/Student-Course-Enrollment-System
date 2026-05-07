@@ -1,0 +1,14 @@
+.main-pane {
+    -fx-background-color: #f4f7fb;
+}
+
+.title-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #2e86de;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}

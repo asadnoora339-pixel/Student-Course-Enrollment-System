@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controllers.EnrollmentController"
+            prefWidth="900" prefHeight="600"
+            styleClass="main-pane">
+
+    <VBox spacing="20"
+          AnchorPane.topAnchor="20"
+          AnchorPane.leftAnchor="30"
+          AnchorPane.rightAnchor="30"
+          AnchorPane.bottomAnchor="20">
+
+        <!-- Title -->
+        <Label text="Student Course Enrollment System"
+               style="-fx-font-size: 28px; -fx-font-weight: bold;" />
+
+        <!-- Form -->
+        <GridPane hgap="15" vgap="15">
+
+            <Label text="Student ID:"
+                   GridPane.rowIndex="0"
+                   GridPane.columnIndex="0"/>
+
+            <TextField fx:id="studentIdField"
+                       promptText="Enter Student ID"
+                       GridPane.rowIndex="0"
+                       GridPane.columnIndex="1"/>
+
+            <Label text="Course ID:"
+                   GridPane.rowIndex="1"
+                   GridPane.columnIndex="0"/>
+
+            <TextField fx:id="courseIdField"
+                       promptText="Enter Course ID"
+                       GridPane.rowIndex="1"
+                       GridPane.columnIndex="1"/>
+
+            <Label text="Enrollment Date:"
+                   GridPane.rowIndex="2"
+                   GridPane.columnIndex="0"/>
+
+            <DatePicker fx:id="datePicker"
+                        GridPane.rowIndex="2"
+                        GridPane.columnIndex="1"/>
+
+        </GridPane>
+
+        <!-- Buttons -->
+        <HBox spacing="10">
+
+            <Button text="Add Enrollment"
+                    onAction="#addEnrollment"/>
+
+            <Button text="Update Enrollment"
+                    onAction="#updateEnrollment"/>
+
+            <Button text="Delete Enrollment"
+                    onAction="#deleteEnrollment"/>
+
+            <Button text="Clear"
+                    onAction="#clearFields"/>
+
+        </HBox>
+
+        <!-- Table -->
+        <TableView fx:id="enrollmentTable" prefHeight="350">
+
+            <columns>
+                <TableColumn fx:id="idColumn"
+                             text="Enrollment ID"
+                             prefWidth="150"/>
+
+                <TableColumn fx:id="studentColumn"
+                             text="Student ID"
+                             prefWidth="180"/>
+
+                <TableColumn fx:id="courseColumn"
+                             text="Course ID"
+                             prefWidth="180"/>
+
+                <TableColumn fx:id="dateColumn"
+                             text="Enrollment Date"
+                             prefWidth="220"/>
+            </columns>
+
+        </TableView>
+
+    </VBox>
+
+</AnchorPane>
